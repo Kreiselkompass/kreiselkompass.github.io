@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的主页</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+      color: #fff;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 520px;
+      background: rgba(255,255,255,0.10);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 18px;
+      padding: 44px 36px;
+      text-align: center;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+    }
+    .avatar {
+      width: 84px; height: 84px;
+      border-radius: 50%;
+      margin: 0 auto 18px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 34px; font-weight: 700;
+      background: rgba(255,255,255,0.22);
+    }
+    h1 { font-size: 26px; margin-bottom: 8px; letter-spacing: .5px; }
+    .subtitle { opacity: .8; font-size: 15px; margin-bottom: 30px; }
+    .links { display: flex; flex-direction: column; gap: 14px; }
+    a.link {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 20px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 12px;
+      color: #fff; text-decoration: none;
+      font-size: 16px;
+      transition: transform .15s ease, background .15s ease;
+    }
+    a.link:hover { background: rgba(255,255,255,0.24); transform: translateY(-2px); }
+    a.link .arrow { opacity: .7; }
+    footer { margin-top: 30px; font-size: 13px; opacity: .55; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">ME</div>
+    <h1>我的主页</h1>
+    <p class="subtitle">欢迎来到我的 GitHub Pages</p>
+    <div class="links">
+      <!-- 把下面的 仓库名 换成你自己的仓库名即可 -->
+      <a class="link" href="./仓库名/">
+        <span>我的文档站点</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+      <a class="link" href="https://github.com/你的用户名">
+        <span>GitHub 主页</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+      <!-- 想加更多入口，照上面格式复制一段 a.link 即可 -->
+    </div>
+    <footer>@你的用户名 · GitHub Pages</footer>
+  </div>
+</body>
+</html>
